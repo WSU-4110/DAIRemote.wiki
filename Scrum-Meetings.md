@@ -1,6 +1,7 @@
 # Sprint 1 Planning Group Meeting  (Sept 10, 2024): 
 - Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
-- Discussed progress on requirements document.
+- Initial introduction to team members of the vision of our project.
+- Distributed roles as members showed interest.
 
 
 # Scrum Meeting (Sept 17, 2024):
