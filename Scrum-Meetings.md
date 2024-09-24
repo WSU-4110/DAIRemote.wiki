@@ -16,4 +16,4 @@
 - Shawi: get a prototype of understanding system tray icon for visual studio
 - Mehad: finish app building and getting connection of UDP between android app and mobile
 - Domenic & Fahim: display profile setup researching and trying to understand source code & break it down
-- Lynn: Work on audio playback
+- Lynn: Work on audio playback (display devices and switch between them)
