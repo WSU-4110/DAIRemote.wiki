@@ -1,0 +1,19 @@
+# Sprint 1 Planning Group Meeting  (Sept 10, 2024): 
+- Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+- Discussed progress on requirements document.
+
+
+# Scrum Meeting (Sept 17, 2024):
+- Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+- Worked on requirements document & ensuring everyone is on the same page.
+
+# Group Meeting (Sept 19, 2024):
+- Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+- Finished up the requirements document
+- Did requirements validation (go through each requirement together)
+- Talked about non-functional requirements
+### Discuss our sprint 1 goal
+- Shawi: get a prototype of understanding system tray icon for visual studio
+- Mehad: finish app building and getting connection of UDP between android app and mobile
+- Domenic & Fahim: display profile setup researching and trying to understand source code & break it down
+- Lynn: Work on audio playback
