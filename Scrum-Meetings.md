@@ -19,5 +19,3 @@
 - Mehad: finish app building and getting connection of UDP between android app and mobile
 - Domenic & Fahim: display profile setup researching and trying to understand source code & break it down
 - Lynn: Work on audio playback (display devices and switch between them)
-# Scrum Meeting (Sept 24, 2024):
-
