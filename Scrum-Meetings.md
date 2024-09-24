@@ -12,7 +12,7 @@
 - Finished up the requirements document
 - Did requirements validation (go through each requirement together)
 - Talked about non-functional requirements
-### Discuss our sprint 1 goal
+### Discussed our sprint 1 goal
 - Shawi: get a prototype of understanding system tray icon for visual studio
 - Mehad: finish app building and getting connection of UDP between android app and mobile
 - Domenic & Fahim: display profile setup researching and trying to understand source code & break it down
