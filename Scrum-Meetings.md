@@ -21,7 +21,6 @@
 - Lynn: Work on audio playback (display devices and switch between them)
 
 # Scrum Meeting (Sept 24, 2024):
-- ### Discussed our sprint 1 goal
 - Shawi: Completed working on System Tray Icon for application, will be working on creating UI in taskbar.
 - Mehad:
 - Lynn: Worked on windows form page to display the audio ouputs. Will work on switching the outputs and improving UI.
