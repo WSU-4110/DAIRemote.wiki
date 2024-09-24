@@ -24,6 +24,6 @@
 - Shawi: Completed working on System Tray Icon for application, will be working on creating UI in taskbar.
 - Mehad:
 - Lynn: Worked on windows form page to display the audio ouputs. Will work on switching the outputs and improving UI.
-- Domenic:
+- Domenic: Worked on understanding the backbone and functions needed for the display manager. Will work on implementing a save function for display profiles.
 - Fahim: Worked on implementing the backend for detecting display settings. Will work on fixing the implementation of retrieving display information.
 
