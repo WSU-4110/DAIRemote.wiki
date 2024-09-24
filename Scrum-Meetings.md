@@ -22,7 +22,7 @@
 
 # Scrum Meeting (Sept 24, 2024):
 - Shawi: Completed working on System Tray Icon for application, will be working on creating UI in taskbar.
-- Mehad: - Mehad: Created Android app with menu buttons, page navigation, and feature icons; adjusted layout for consistent UI across devices. Researched running app via BlueStacks and emulator using cmd. Next steps is enable reading and connecting to local servers.
+- Mehad: Created Android app with menu buttons, page navigation, and feature icons; adjusted layout for consistent UI across devices. Researched running app via BlueStacks and emulator using cmd. Next steps is enable reading and connecting to local servers.
 - Lynn: Worked on windows form page to display the audio ouputs. Will work on switching the outputs and improving UI.
 - Domenic: Worked on understanding the backbone and functions needed for the display manager. Will work on implementing a save function for display profiles.
 - Fahim: Worked on implementing the backend for detecting display settings. Will work on fixing the implementation of retrieving display information.
