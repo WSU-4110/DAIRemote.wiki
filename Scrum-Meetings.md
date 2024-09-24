@@ -25,5 +25,5 @@
 - Mehad:
 - Lynn: Worked on windows form page to display the audio ouputs. Will work on switching the outputs and improving UI.
 - Domenic:
-- Fahim: 
+- Fahim: Worked on implementing the backend for detecting display settings. Will work on fixing the implementation of retrieving display information.
 
