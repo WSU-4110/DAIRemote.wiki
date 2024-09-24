@@ -21,6 +21,10 @@
 - Lynn: Work on audio playback (display devices and switch between them)
 
 # Scrum Meeting (Sept 24, 2024):
-- Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
-- Members produced requirements related to the components they are in charge off.
-- Further ensured members shared the same vision for the project end goal.
+- ### Discussed our sprint 1 goal
+- Shawi:
+- Mehad:
+- Lynn: 
+- Domenic:
+- Fahim: 
+
