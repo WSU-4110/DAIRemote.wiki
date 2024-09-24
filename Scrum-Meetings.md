@@ -24,7 +24,7 @@
 - ### Discussed our sprint 1 goal
 - Shawi: Completed working on System Tray Icon for application, will be working on creating UI in taskbar.
 - Mehad:
-- Lynn: 
+- Lynn: Worked on windows form page to display the audio ouputs. Will work on switching the outputs and improving UI.
 - Domenic:
 - Fahim: 
 
