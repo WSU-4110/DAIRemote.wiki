@@ -11,9 +11,10 @@
 
 # Group Meeting (Sept 19, 2024):
 - Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
-- Finished up the requirements document
-- Did requirements validation (go through each requirement together)
-- Talked about non-functional requirements
+- Members produced requirements for the component of the project they were in charge of.
+- Members conducted requirement validation as a group.
+- Members produced non-functional requirements
+- Members validated non-functional requirements
 ### Discussed our sprint 1 goal
 - Shawi: get a prototype of understanding system tray icon for visual studio
 - Mehad: finish app building and getting connection of UDP between android app and mobile
