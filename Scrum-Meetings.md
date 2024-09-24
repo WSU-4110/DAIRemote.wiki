@@ -14,12 +14,12 @@
 - Members produced requirements for the component of the project they were in charge of.
 - Members conducted requirement validation as a group.
 - Members produced non-functional requirements
-- Members validated non-functional requirements
+- Members conducted non-functional requirements validation as a group.
 ### Discussed our sprint 1 goal
-- Shawi: get a prototype of understanding system tray icon for visual studio
-- Mehad: finish app building and getting connection of UDP between android app and mobile
-- Domenic & Fahim: display profile setup researching and trying to understand source code & break it down
-- Lynn: Work on audio playback (display devices and switch between them)
+- Shawi: Gain an understanding of system tray applications and produce a prototype using visual studio.
+- Mehad: Produce an app prototype and implement server client communication prototype.
+- Domenic & Fahim: Implement backend code required to detect display information.
+- Lynn: Implement functionality to detect audio output devices from the host PC.
 
 # Scrum Meeting (Sept 24, 2024):
 - Shawi: Completed working on System Tray Icon for application, will be working on creating UI in taskbar.
