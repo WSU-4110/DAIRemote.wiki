@@ -22,7 +22,7 @@
 
 # Scrum Meeting (Sept 24, 2024):
 - ### Discussed our sprint 1 goal
-- Shawi:
+- Shawi: Completed working on System Tray Icon for application, will be working on creating UI in taskbar.
 - Mehad:
 - Lynn: 
 - Domenic:
