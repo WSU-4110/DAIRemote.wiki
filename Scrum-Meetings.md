@@ -6,7 +6,8 @@
 
 # Scrum Meeting (Sept 17, 2024):
 - Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
-- Worked on requirements document & ensuring everyone is on the same page.
+- Members produced requirements related to the components they are in charge off.
+- Further ensured members shared the same vision for the project end goal.
 
 # Group Meeting (Sept 19, 2024):
 - Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
