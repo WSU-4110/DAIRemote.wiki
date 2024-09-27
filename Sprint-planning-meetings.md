@@ -1,0 +1,17 @@
+# Sprint 1 Planning Group Meeting (Sept 10, 2024):
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+- Initial introduction to team members of the vision of our project.
+- Distributed roles as members showed interest.
+
+### Roles
+Team Lead: Fahim
+- In charge of overseeing the progress being made on each core component of our project and ensuring that we meet the requirements and deadlines we have set out. Additionally, will be involved in both the back-end and front-end of our core functionalities.
+
+UI/Android Dev: Mehad Ali
+- Responsible for producing clean and intuitive interfaces for our mobile application and ensuring recognition of gestures that are communicated to the host computer.
+
+Audio Dev: Lynn Hakim
+- Responsible for detecting audio playback devices and implementing functionality to switch the current audio output device with a hotkey.
+
+Q/A Test & Front-end Dev: Shawinder Minhas
+- In charge of running unit tests, integration tests, and performing system testing to ensure all core functionalities behave as expected and to ensure proper communication between a windows desktop and android device. Additionally, will be involved with the front-end of our application
