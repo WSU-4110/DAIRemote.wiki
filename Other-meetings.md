@@ -25,3 +25,10 @@ Date: Sept 24, 2024
 - Lynn: Worked on windows form page to display the audio ouputs. Will work on switching the outputs and improving UI.
 - Domenic: Worked on understanding the backbone and functions needed for the display manager. Will work on implementing a save function for display profiles.
 - Fahim: Worked on implementing the backend for detecting display settings. Will work on fixing the implementation of retrieving display information.
+
+# Sprint 1 Checkup & Assignment 3: Usecase Diagram Discussion
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Date: Sept 26, 2024
+- Members collaborated on assignment 3 and produced a usecase diagram for DAIRemote.
+- Members distributed which story to work on for parts 2 & 3 according to member roles.
+- Members discussed current progress on sprint 1 features and planning for sprint 1 demo.
