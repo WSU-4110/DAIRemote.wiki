@@ -3,7 +3,10 @@ DAIRemote is a versatile display, audio, and input remote for Windows desktops. 
 * Save and load display profiles
 * Cycle through audio playback devices
 * Use an Android phone as a keyboard and mouse input
-  
+
+Meeting Minutes:
+- [Sprint planning minutes](https://github.com/WSU-4110/DAIRemote/wiki/Sprint-planning-meetings)
+- [Other minutes](https://github.com/WSU-4110/DAIRemote/wiki/Other-meetings)
 
 ## Team Members:
 - Shawinder Minhas - [hk1225@wayne.edu](mailto:hk1225@wayne.edu)
