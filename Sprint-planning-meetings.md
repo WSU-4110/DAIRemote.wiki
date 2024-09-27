@@ -1,5 +1,6 @@
-# Sprint 1 Planning Group Meeting (Sept 10, 2024):
+# Sprint 1
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Date: Sept 10, 2024
 - Initial introduction to team members of the vision of our project.
 - Distributed roles as members showed interest.
 
