@@ -32,3 +32,8 @@ Date: Sept 26, 2024
 - Members collaborated on assignment 3 and produced a usecase diagram for DAIRemote.
 - Members distributed which story to work on for parts 2 & 3 according to member roles.
 - Members discussed current progress on sprint 1 features and planning for sprint 1 demo.
+
+# Sprint 1 Demo Practice:
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Date: Sept 29, 2024
+- Discussed plan for how Sprint 1 presentation will go (what has been done and order of presenters)
