@@ -9,7 +9,7 @@ Lynn
 - Start Doing: Integrate backend audio hotkeys and implement audio changing
 
 Shawi
-- Start Doing: Improve upon desktop application UI
+- Start Doing: Improve upon desktop application. Add functionality for different buttons.
 
 Mehad
 - Start Doing: Work on searching for UDP server host
