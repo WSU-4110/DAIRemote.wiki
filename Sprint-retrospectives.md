@@ -14,5 +14,6 @@ Shawi
 Mehad
 - Start Doing: Work on searching for UDP server host
 
-Continue Doing: Our progress and goals are being met, therefore satisfactory progress is being made and should continue.
-Stop Doing: Stop having unified and standardized code due to multiple collaborators.
+Group
+- Continue Doing: Our progress and goals are being met, therefore satisfactory progress is being made and should continue.
+- Stop Doing: Stop having unified and standardized code due to multiple collaborators.
