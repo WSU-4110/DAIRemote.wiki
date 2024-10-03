@@ -3,7 +3,7 @@ Fahim
 - Start Doing: Will start working on server client communication backend
 
 Dominic
-- Start Doing: Integrate backend for deleting display profile delete and update the 
+- Start Doing: Integrate backend for deleting display profile delete and update the UI of desktop app for display functions.
 
 Lynn
 - Start Doing: Integrate backend audio hotkeys and implement audio changing
