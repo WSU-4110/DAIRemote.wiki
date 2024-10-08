@@ -25,3 +25,10 @@ Date: October 3, 2024
 
 Goal:
 - Make significant progress in backend for server-client communication, audio hotkey integration, display functions, and front-end of Android & Desktop applications.
+
+Roles:
+- Fahim: Working on server client communication backend
+- Domenic: Implement backend for deleting display profile delete and update the UI of desktop app for display functions
+- Lynn: Integrate backend audio hotkeys and implement audio changing
+- Shawi: Improve upon desktop application. Add functionality for different buttons
+- Mehad: Work on searching for UDP server host. Find a way to connect to server without hardcoding local ip address.
