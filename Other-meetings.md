@@ -1,5 +1,5 @@
 # Assignment 2: SRS Discussion
-Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder</br>
 Date: Sept 17, 2024
 - Members produced requirements related to the components they are in charge off.
 - Further ensured members shared the same vision for the project end goal.
