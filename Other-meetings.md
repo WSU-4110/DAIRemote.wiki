@@ -49,6 +49,6 @@ Progress & todo
 - Lynn: Implementing backend necessary to change selected audio device and implement hotkey detection.
 - Domenic: Implementing delete profile backend and UI for save, load, and delete.
 - Fahim: Implementing backend necessary to handle client and host communication.<br />
-Blockers<br />
+Blockers
 - Mehad: Difficulty searching for available hosts through open port detection.
 - Lynn: Difficulty detecting key combinations.
