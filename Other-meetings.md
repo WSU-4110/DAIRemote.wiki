@@ -5,7 +5,7 @@ Date: Sept 17, 2024
 - Further ensured members shared the same vision for the project end goal.
 
 # Sprint 1 Checkup & Assignment 2: SRS Follow-up
-Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 19, 2024
 - Members produced requirements for the component of the project they were in charge of.
 - Members conducted requirement validation as a group.
@@ -18,7 +18,7 @@ Date: Sept 19, 2024
 - Lynn: Implement functionality to detect audio output devices from the host PC.
 
 # Sprint 1 Checkup
-Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 24, 2024
 - Shawi: Completed working on System Tray Icon for application, will be working on creating UI in taskbar.
 - Mehad: Created Android app with menu buttons, page navigation, and feature icons; adjusted layout for consistent UI across devices. Researched running app via BlueStacks and emulator using cmd. Next steps is enable reading and connecting to local servers.
@@ -27,19 +27,19 @@ Date: Sept 24, 2024
 - Fahim: Worked on implementing the backend for detecting display settings. Will work on fixing the implementation of retrieving display information.
 
 # Sprint 1 Checkup & Assignment 3: Usecase Diagram Discussion
-Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 26, 2024
 - Members collaborated on assignment 3 and produced a usecase diagram for DAIRemote.
 - Members distributed which story to work on for parts 2 & 3 according to member roles.
 - Members discussed current progress on sprint 1 features and planning for sprint 1 demo.
 
 # Sprint 1 Demo Meeting
-Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 29, 2024
 - Discussed plan for how Sprint 1 presentation will go (what has been done and order of presenters)
 
 # Scrum Meeting
-Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 8, 2024
 - Members discussed current progress made for Sprint 2
 ### Sprint 2 Progress
