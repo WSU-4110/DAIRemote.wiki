@@ -16,3 +16,12 @@ Audio Dev: Lynn Hakim
 
 Q/A Test & Front-end Dev: Shawinder Minhas
 - In charge of running unit tests, integration tests, and performing system testing to ensure all core functionalities behave as expected and to ensure proper communication between a windows desktop and android device. Additionally, will be involved with the front-end of our application
+
+# Sprint 2
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder <br />
+Date: October 3, 2024
+- Discussed goals of Sprint 2
+- Distributed tasks to members based on previous Sprint 1 tasks.
+
+Goal:
+- Make significant progress in backend for server-client communication, audio hotkey integration, display functions, and front-end of Android & Desktop applications.
