@@ -37,3 +37,14 @@ Date: Sept 26, 2024
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
 Date: Sept 29, 2024
 - Discussed plan for how Sprint 1 presentation will go (what has been done and order of presenters)
+
+# Scrum Meeting
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder
+Date: Oct 8, 2024
+- Members discussed current progress made for Sprint 2
+### Sprint 2 Progress
+- Shawi: Improving upon desktop application UI.
+- Mehad: Implementing available host detection.
+- Lynn: Implementing backend necessary to change selected audio device.
+- Domenic: Implementing delete profile backend and UI for save, load, and delete.
+- Fahim: Implementing backend necessary to handle client and host communication
