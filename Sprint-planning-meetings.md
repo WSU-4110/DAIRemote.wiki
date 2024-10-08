@@ -23,10 +23,10 @@ Date: October 3, 2024
 - Discussed goals of Sprint 2
 - Distributed tasks to members based on previous Sprint 1 tasks.
 
-Goal:
+### Goal:
 - Make significant progress in backend for server-client communication, audio hotkey integration, display functions, and front-end of Android & Desktop applications.
 
-Roles:
+### Roles:
 - Fahim: Working on server client communication backend
 - Domenic: Implement backend for deleting display profile delete and update the UI of desktop app for display functions
 - Lynn: Integrate backend audio hotkeys and implement audio changing
