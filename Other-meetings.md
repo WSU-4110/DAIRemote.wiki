@@ -42,9 +42,13 @@ Date: Sept 29, 2024
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 8, 2024
 - Members discussed current progress made for Sprint 2
-### Sprint 2 Progress
+### Sprint 2 Notes
+Progress & todo
 - Shawi: Improving upon desktop application UI.
 - Mehad: Implementing available host detection from client app.
 - Lynn: Implementing backend necessary to change selected audio device and implement hotkey detection.
 - Domenic: Implementing delete profile backend and UI for save, load, and delete.
 - Fahim: Implementing backend necessary to handle client and host communication.
+Blockers
+- Mehad: Difficulty searching for available hosts through open port detection.
+- Lynn: Difficulty detecting key combinations.
