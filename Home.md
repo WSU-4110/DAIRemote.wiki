@@ -6,7 +6,10 @@ DAIRemote is a versatile display, audio, and input remote for Windows desktops. 
 
 Meeting Minutes:
 - [Sprint planning minutes](https://github.com/WSU-4110/DAIRemote/wiki/Sprint-planning-meetings)
+- [Sprint retrospective minutes](https://github.com/WSU-4110/DAIRemote/wiki/Sprint-retrospectives)
 - [Other minutes](https://github.com/WSU-4110/DAIRemote/wiki/Other-meetings)
+- [Sprint backlogs](https://github.com/WSU-4110/DAIRemote/wiki/Sprint-backlogs)
+
 
 ## Team Members:
 - Shawinder Minhas (shawiminhas) - [hk1225@wayne.edu](mailto:hk1225@wayne.edu)
