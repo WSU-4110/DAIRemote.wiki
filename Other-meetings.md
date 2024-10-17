@@ -59,7 +59,7 @@ Date: Oct 17, 2024
 - Shawi: 
 - Mehad: Completed client broadcast search for host & connection. Next steps: creating interactive tutorial for Android app.
 - Lynn: Worked on audio output switching. Next steps: implement hotkey for audio output switching using SoundSwitch
-- Domenic: 
+- Domenic: Worked on delete display profile function in backend and looked into possible UI changes.
 - Fahim: Completed implementation of server client communication backend.
 ### Assignment 4 Functional Story
 - Shawi: 
