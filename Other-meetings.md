@@ -56,13 +56,13 @@ Date: Oct 8, 2024
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 17, 2024
 ### Sprint 2 Progress Notes
-- Shawi: 
+- Shawi: Working on system tray icon and continue doing that for more functionality
 - Mehad: Completed client broadcast search for host & connection. Next steps: creating interactive tutorial for Android app.
 - Lynn: Worked on audio output switching. Next steps: implement hotkey for audio output switching using SoundSwitch
 - Domenic: Worked on delete display profile function in backend and looked into possible UI changes.
 - Fahim: Completed implementation of server client communication backend.
 ### Assignment 4 Functional Story
-- Shawi: 
+- Shawi: System tray icon
 - Mehad: Client broadcast search for host.
 - Lynn: Display audio output options. 
 - Domenic: Saving display profiles.
