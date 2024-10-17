@@ -65,5 +65,5 @@ Date: Oct 17, 2024
 - Shawi: 
 - Mehad: Client broadcast search for host.
 - Lynn: 
-- Domenic: 
+- Domenic: Saving display profiles.
 - Fahim: Communication server backend.
