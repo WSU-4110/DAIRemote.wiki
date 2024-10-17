@@ -57,7 +57,7 @@ Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 17, 2024
 ### Sprint 2 Progress Notes
 - Shawi: 
-- Mehad: 
+- Mehad: Completed client broadcast search for host & connection. Next steps: creating interactive tutorial for Android app.
 - Lynn: 
 - Domenic: 
 - Fahim: Completed implementation of server client communication backend.
