@@ -60,10 +60,10 @@ Date: Oct 17, 2024
 - Mehad: 
 - Lynn: 
 - Domenic: 
-- Fahim: 
-### Assignment 4 Roles
+- Fahim: Completed implementation of server client communication backend.
+### Assignment 4 Functional Story
 - Shawi: 
-- Mehad: 
+- Mehad: Client broadcast search for host.
 - Lynn: 
 - Domenic: 
-- Fahim: 
+- Fahim: Communication server backend.
