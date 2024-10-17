@@ -58,12 +58,12 @@ Date: Oct 17, 2024
 ### Sprint 2 Progress Notes
 - Shawi: 
 - Mehad: Completed client broadcast search for host & connection. Next steps: creating interactive tutorial for Android app.
-- Lynn: 
+- Lynn: Worked on audio output switching. Next steps: implement hotkey for audio output switching using SoundSwitch
 - Domenic: 
 - Fahim: Completed implementation of server client communication backend.
 ### Assignment 4 Functional Story
 - Shawi: 
 - Mehad: Client broadcast search for host.
-- Lynn: 
+- Lynn: Display audio output options. 
 - Domenic: Saving display profiles.
 - Fahim: Communication server backend.
