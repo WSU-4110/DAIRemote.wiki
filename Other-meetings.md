@@ -51,3 +51,19 @@ Date: Oct 8, 2024
 ### Sprint 2 Blockers
 - Mehad: Difficulty searching for available hosts through open port detection.
 - Lynn: Difficulty detecting key combinations.
+
+# Sprint 2 Checkup & Assignment 4 Role Distribution
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
+Date: Oct 17, 2024
+### Sprint 2 Progress Notes
+- Shawi: 
+- Mehad: 
+- Lynn: 
+- Domenic: 
+- Fahim: 
+### Assignment 4 Roles
+- Shawi: 
+- Mehad: 
+- Lynn: 
+- Domenic: 
+- Fahim: 
