@@ -67,3 +67,25 @@ Date: Oct 17, 2024
 - Lynn: Display audio output options. 
 - Domenic: Saving display profiles.
 - Fahim: Communication server backend.
+
+# Scrum Meeting
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
+Date: Oct 8, 2024
+### Sprint 2 Progress
+- Shawi:
+- Mehad:
+- Lynn:
+- Domenic:
+- Fahim: Improved app notification system & further improved interaction page's handling of keyboard events and general layout. Additionally, implemented keyboard toolbar to further enhance the user's interactions with the host.
+### Sprint 2 Todo
+- Shawi:
+- Mehad:
+- Lynn:
+- Domenic:
+- Fahim: Cleanup and review current implementations.
+### Sprint 2 Blockers
+- Shawi:
+- Mehad:
+- Lynn:
+- Domenic:
+- Fahim:
