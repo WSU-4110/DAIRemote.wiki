@@ -75,16 +75,16 @@ Date: Oct 22, 2024
 - Shawi:
 - Mehad:
 - Lynn:
-- Domenic:
+- Domenic: Implemented delete function and added appropriate button to desktop application UI. Also, implemented dropdown menus on the load and delete buttons to show display config files that have already been saved.
 - Fahim: Improved app notification system & further improved interaction page's handling of keyboard events and general layout. Additionally, implemented keyboard toolbar to further enhance the user's interactions with the host.
 ### Sprint 2 Todo
 - Shawi:
 - Mehad:
 - Lynn:
-- Domenic:
+- Domenic: Revamp and improve the UI of the desktop application. Fix the "Load Display Config" button on the desktop application UI.
 - Fahim: Cleanup and review current implementations.
 ### Sprint 2 Blockers
 - Shawi:
 - Mehad:
 - Lynn:
-- Domenic:
+- Domenic: "Load Display Config" button on UI.
