@@ -1,5 +1,5 @@
 # Sprint 1 Retrospective (October 3, 2024)
-Date: Oct 3, 2024 </br >
+Date: Oct 3, 2024 <br />
 Individuals
 - Fahim Start Doing: Will start working on server client communication backend.
 - Domenic Start Doing: Implement backend for deleting display profile delete and update the UI of desktop app for display functions.
