@@ -73,18 +73,17 @@ Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 22, 2024
 ### Sprint 2 Progress
 - Shawi:
-- Mehad:
+- Mehad: Finished working on searching & connecting to local hosts. Implemented basic functionality for interactive tutorial on Android app.
 - Lynn:
 - Domenic: Implemented delete function and added appropriate button to desktop application UI. Also, implemented dropdown menus on the load and delete buttons to show display config files that have already been saved.
 - Fahim: Improved app notification system & further improved interaction page's handling of keyboard events and general layout. Additionally, implemented keyboard toolbar to further enhance the user's interactions with the host.
 ### Sprint 2 Todo
 - Shawi:
-- Mehad:
-- Lynn:
+- Mehad: Finish up interactive tutorial for Android app. Work on implementing functionality to allow the user to directly input the ip address.
+- Lynn: 
 - Domenic: Revamp and improve the UI of the desktop application. Fix the "Load Display Config" button on the desktop application UI.
 - Fahim: Cleanup and review current implementations.
 ### Sprint 2 Blockers
 - Shawi:
-- Mehad:
 - Lynn:
 - Domenic: "Load Display Config" button on UI.
