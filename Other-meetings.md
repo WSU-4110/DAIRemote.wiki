@@ -70,7 +70,7 @@ Date: Oct 17, 2024
 
 # Scrum Meeting
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
-Date: Oct 8, 2024
+Date: Oct 22, 2024
 ### Sprint 2 Progress
 - Shawi:
 - Mehad:
