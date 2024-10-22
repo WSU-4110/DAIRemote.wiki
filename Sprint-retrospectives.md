@@ -1,4 +1,4 @@
-# Sprint 1 Retrospective (October 3, 2024)
+# Sprint 1 Retrospective
 Date: Oct 3, 2024 <br />
 Individuals
 - Fahim Start Doing: Will start working on server client communication backend.
