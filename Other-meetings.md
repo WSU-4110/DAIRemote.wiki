@@ -87,3 +87,20 @@ Date: Oct 22, 2024
 - Shawi:
 - Lynn:
 - Domenic: "Load Display Config" button on UI.
+
+# Sprint 2 Checkup
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
+Date: Oct 24, 2024
+- Discussed Sprint 2 progress and how Presentation 3 will go.
+### Sprint 2 Progress
+- Shawi:
+- Mehad: 
+- Lynn:
+- Domenic:
+- Fahim:
+### Sprint 2 Todo
+- Shawi:
+- Mehad: Work on implementing functionality to allow the user to directly input the ip address.
+- Lynn: 
+- Domenic:
+- Fahim: 
