@@ -96,11 +96,11 @@ Date: Oct 24, 2024
 - Shawi:
 - Mehad: Finished implementing interactive tutorial for Android application
 - Lynn:
-- Domenic:
+- Domenic: Worked on changing and fixing implementation of load and delete functions in desktop application UI.
 - Fahim:
 ### Sprint 2 Todo
 - Shawi:
 - Mehad: Work on implementing functionality to allow the user to directly input the ip address.
 - Lynn: 
-- Domenic:
+- Domenic: Work on redesigning the UI and correctly implementing the load and delete functions on the desktop application.
 - Fahim: 
