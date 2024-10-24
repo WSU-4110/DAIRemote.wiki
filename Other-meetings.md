@@ -94,7 +94,7 @@ Date: Oct 24, 2024
 - Discussed Sprint 2 progress and how Presentation 3 will go.
 ### Sprint 2 Progress
 - Shawi:
-- Mehad: 
+- Mehad: Finished implementing interactive tutorial for Android application
 - Lynn:
 - Domenic:
 - Fahim:
