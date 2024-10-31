@@ -43,7 +43,7 @@ Date: October 31, 2024
 
 ### Roles:
 - Fahim: Implement hotkey functionality & continue reviewing code and redesigning as needed.
-- Domenic: 
+- Domenic: Revamp the UI and possibly add hotkeys to desktop application.
 - Lynn: 
 - Shawi: 
 - Mehad: 
