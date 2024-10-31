@@ -14,7 +14,7 @@ Group
 Date: Oct 31, 2024 <br />
 Individuals
 - Fahim<br />Start Doing: Will start working on improving current app functionality and conduct bug fixing. Additionally, will take a look over entire code base for cleaning and further coding design improvements.
-- Domenic Start Doing: 
+- Domenic Start Doing: Will start redesigning and cleaning up the desktop application UI.
 - Lynn Start Doing: 
 - Shawinder Start Doing: 
 - Mehad Start Doing: 
