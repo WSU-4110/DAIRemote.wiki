@@ -17,7 +17,7 @@ Individuals
 - Domenic Start Doing: Will start redesigning and cleaning up the desktop application UI.
 - Lynn Start Doing: 
 - Shawinder Start Doing: 
-- Mehad Start Doing: 
+- Mehad Start Doing: Work on improving the interactive tutorial, handle cases, and improve the design of the tutorial.
 
 Group
 - Start Doing: Start cleaning up current implementations and fix bugs as needed.
