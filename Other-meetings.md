@@ -74,18 +74,18 @@ Date: Oct 22, 2024
 ### Sprint 2 Progress
 - Shawi: Finished working on system tray.
 - Mehad: Finished working on searching & connecting to local hosts. Implemented basic functionality for interactive tutorial on Android app.
-- Lynn:
+- Lynn: Implement Naudio library to switch between audio output devices
 - Domenic: Implemented delete function and added appropriate button to desktop application UI. Also, implemented dropdown menus on the load and delete buttons to show display config files that have already been saved.
 - Fahim: Improved app notification system & further improved interaction page's handling of keyboard events and general layout. Additionally, implemented keyboard toolbar to further enhance the user's interactions with the host.
 ### Sprint 2 Todo
 - Shawi: Work on UI
 - Mehad: Finish up interactive tutorial for Android app. Work on implementing functionality to allow the user to directly input the ip address.
-- Lynn: 
+- Lynn: Complete the switching between audio devices
 - Domenic: Revamp and improve the UI of the desktop application. Fix the "Load Display Config" button on the desktop application UI.
 - Fahim: Cleanup and review current implementations.
 ### Sprint 2 Blockers
 - Shawi: None
-- Lynn:
+- Lynn: Naudio library 
 - Domenic: "Load Display Config" button on UI.
 
 # Sprint 2 Checkup
@@ -95,12 +95,12 @@ Date: Oct 24, 2024
 ### Sprint 2 Progress
 - Shawi: Completed system tray
 - Mehad: Finished implementing interactive tutorial for Android application
-- Lynn:
+- Lynn: Worked with soundswitch instead of naudio
 - Domenic: Worked on changing and fixing implementation of load and delete functions in desktop application UI.
 - Fahim: Sprint 2 goals met.
 ### Sprint 2 Todo
 - Shawi: Work on UI or help with switching audio devices
 - Mehad: Work on implementing functionality to allow the user to directly input the ip address.
-- Lynn: 
+- Lynn: Continue working on switching between audio devices
 - Domenic: Work on redesigning the UI and correctly implementing the load and delete functions on the desktop application.
 - Fahim: Review implementation of sprint 2 goals to find room for improvement.
