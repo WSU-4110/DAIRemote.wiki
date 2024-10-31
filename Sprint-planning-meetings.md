@@ -46,4 +46,4 @@ Date: October 31, 2024
 - Domenic: Revamp the UI and possibly add hotkeys to desktop application.
 - Lynn: 
 - Shawi: 
-- Mehad: 
+- Mehad: Improve design & functionality of interactive tutorial.
