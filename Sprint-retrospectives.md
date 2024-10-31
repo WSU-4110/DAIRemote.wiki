@@ -10,3 +10,16 @@ Individuals
 Group
 - Continue Doing: Our progress and goals are being met, therefore satisfactory progress is being made and should continue.
 - Stop Doing: Stop having unstandardized code due to multiple collaborators.
+# Sprint 2 Retrospective
+Date: Oct 31, 2024 <br />
+Individuals
+- Fahim<br />Start Doing: Will start working on improving current app functionality and conduct bug fixing. Additionally, will take a look over entire code base for cleaning and further coding design improvements.
+- Domenic Start Doing: 
+- Lynn Start Doing: 
+- Shawinder Start Doing: 
+- Mehad Start Doing: 
+
+Group
+- Start Doing: Start cleaning up current implementations and fix bugs as needed.
+- Continue Doing: Our goals are being met, therefore satisfactory progress is being made and should continue.
+- Stop Doing: Stop having unstandardized code due to multiple collaborators.
