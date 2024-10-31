@@ -32,3 +32,18 @@ Date: October 3, 2024
 - Lynn: Integrate backend audio hotkeys and implement audio changing
 - Shawi: Improve upon desktop application. Add functionality for different buttons
 - Mehad: Work on searching for UDP server host. Find a way to connect to server without hardcoding local ip address.
+
+# Sprint 3
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder <br />
+Date: October 31, 2024
+- Discussed goals of Sprint 3 & distributed roles.
+
+### Goals:
+- Implement hotkey functionality, improve desktop application UI, implement observers to update desktop application UI, & continue cleaning up and improving design of current implementations.
+
+### Roles:
+- Fahim: Implement hotkey functionality & continue reviewing code and redesigning as needed.
+- Domenic: 
+- Lynn: 
+- Shawi: 
+- Mehad: 
