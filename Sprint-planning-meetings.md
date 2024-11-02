@@ -45,5 +45,5 @@ Date: October 31, 2024
 - Fahim: Implement hotkey functionality & continue reviewing code and redesigning as needed.
 - Domenic: Revamp the UI and possibly add hotkeys to desktop application.
 - Lynn: Implement hotkey item in the system tray and remove the play back device item
-- Shawi: 
+- Shawi: Implement minimized to system tray on application launch and minimization of application to system tray on - or x clicked on application window. Improve application styling. Implement display profiles update on observation of profile directory.
 - Mehad: Improve design & functionality of interactive tutorial.
