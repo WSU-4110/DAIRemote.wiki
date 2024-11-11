@@ -16,7 +16,7 @@ Individuals
 - Fahim<br />Start Doing: Will start working on improving current app functionality and conduct bug fixing. Additionally, will take a look over entire code base for cleaning and further coding design improvements.
 - Domenic Start Doing: Will start redesigning and cleaning up the desktop application UI.
 - Lynn Start Doing: Work on Hotkey item in system tray 
-- Shawinder Start Doing: 
+- Shawinder Start Doing: Work on system tray and application UI
 - Mehad Start Doing: Work on improving the interactive tutorial, handle cases, and improve the design of the tutorial.
 
 Group
