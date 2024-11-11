@@ -1,10 +1,10 @@
-# Assignment 2: SRS Discussion
+# 9/17 Assignment 2: SRS Discussion
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 17, 2024
 - Members produced requirements related to the components they are in charge off.
 - Further ensured members shared the same vision for the project end goal.
 
-# Sprint 1 Checkup
+# 9/24 Sprint 1 Checkup
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 24, 2024
 - Shawi: Completed working on System Tray Icon for application, will be working on creating UI in taskbar.
@@ -13,7 +13,7 @@ Date: Sept 24, 2024
 - Domenic: Worked on understanding the backbone and functions needed for the display manager. Will work on implementing a save function for display profiles.
 - Fahim: Worked on implementing the backend for detecting display settings. Will work on fixing the implementation of retrieving display information.
 
-# Scrum Meeting
+# 10/8 Scrum Meeting
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 8, 2024
 - Members discussed current progress made for Sprint 2
@@ -27,7 +27,7 @@ Date: Oct 8, 2024
 - Mehad: Difficulty searching for available hosts through open port detection.
 - Lynn: Difficulty detecting key combinations.
 
-# Scrum Meeting
+# 10/22 Scrum Meeting
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 22, 2024
 ### Sprint 2 Progress
