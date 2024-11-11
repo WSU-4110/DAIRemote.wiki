@@ -1,4 +1,4 @@
-# Sprint 1 Checkup & Assignment 2: SRS Follow-up
+# 9/19 Sprint 1 Checkup & Assignment 2: SRS Follow-up
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 19, 2024
 - Members produced requirements for the component of the project they were in charge of.
@@ -11,19 +11,19 @@ Date: Sept 19, 2024
 - Domenic & Fahim: Implement backend code required to detect display information.
 - Lynn: Implement functionality to detect audio output devices from the host PC.
 
-# Sprint 1 Checkup & Assignment 3: Usecase Diagram Discussion
+# 9/26 Sprint 1 Checkup & Assignment 3: Usecase Diagram Discussion
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 26, 2024
 - Members collaborated on assignment 3 and produced a usecase diagram for DAIRemote.
 - Members distributed which story to work on for parts 2 & 3 according to member roles.
 - Members discussed current progress on sprint 1 features and planning for sprint 1 demo.
 
-# Sprint 1 Demo Meeting
+# 9/29 Sprint 1 Demo Meeting
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Sept 29, 2024
 - Discussed plan for how Sprint 1 presentation will go (what has been done and order of presenters)
 
-# Sprint 2 Checkup & Assignment 4 Role Distribution
+# 10/17 Sprint 2 Checkup & Assignment 4 Role Distribution
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 17, 2024
 ### Sprint 2 Progress Notes
@@ -39,7 +39,7 @@ Date: Oct 17, 2024
 - Domenic: Saving display profiles.
 - Fahim: Communication server backend.
 
-# Sprint 2 Checkup
+# 10/24 Sprint 2 Checkup
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Oct 24, 2024
 - Discussed Sprint 2 progress and how Presentation 3 will go.
