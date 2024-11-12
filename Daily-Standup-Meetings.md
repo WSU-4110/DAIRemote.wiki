@@ -46,3 +46,15 @@ Date: Oct 22, 2024
 - Shawi: None
 - Lynn: Naudio library 
 - Domenic: "Load Display Config" button on UI.
+
+# 11/12 Scrum Meeting
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
+Date: Nov 12, 2024
+### Sprint 3 Progress
+- Shawi: 
+- Mehad: 
+- Lynn: 
+- Domenic: 
+- Fahim: 
+### Sprint 3 Todo
+- As a group, we should begin developing our unit tests and continue revising our current implementations.
