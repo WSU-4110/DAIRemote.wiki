@@ -55,6 +55,6 @@ Date: Nov 12, 2024
 - Mehad: 
 - Lynn: 
 - Domenic: 
-- Fahim: 
+- Fahim: Did a lot of bug fixing to prevent a repeat of the issues during sprint presentation 2 regarding the interaction of the client being relayed to the host. Applied some redesigning where applicable. Applied code style to VS to ensure uniform standards among collaborators.
 ### Sprint 3 Todo
 - As a group, we should begin developing our unit tests and continue revising our current implementations.
