@@ -52,7 +52,7 @@ Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Nov 12, 2024
 ### Sprint 3 Progress
 - Shawi: 
-- Mehad: 
+- Mehad: Worked on restructuring the android app interactive tutorial (adding steps, changing order of how it goes) and handled various edge cases. 
 - Lynn: 
 - Domenic: 
 - Fahim: Did a lot of bug fixing to prevent a repeat of the issues during sprint presentation 2 regarding the interaction of the client being relayed to the host. Applied some redesigning where applicable. Applied code style to VS to ensure uniform standards among collaborators.
