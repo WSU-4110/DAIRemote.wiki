@@ -54,7 +54,13 @@ Date: Nov 12, 2024
 - Shawi: 
 - Mehad: Worked on restructuring the android app interactive tutorial (adding steps, changing order of how it goes) and handled various edge cases. 
 - Lynn: Worked on implementing the hotkey functionality in the UI so the users can choose the hotkey they want to use and set new ones if desired.
-- Domenic: 
+- Domenic: Redesigned desktop UI for applying and deleting desktop profiles.
 - Fahim: Did a lot of bug fixing to prevent a repeat of the issues during sprint presentation 2 regarding the interaction of the client being relayed to the host. Applied some redesigning where applicable. Applied code style to VS to ensure uniform standards among collaborators.
 ### Sprint 3 Todo
 - As a group, we should begin developing our unit tests and continue revising our current implementations.
+
+# 11/19 Scrum Meeting
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
+Date: Nov 19, 2024
+### Sprint 3 Progress
+- Goals have been achieved. All that remains are implementing unit tests and including them in our workflow. Additionally, any touch ups needed for our wiki, readme, etc. should be worked on in the remaining time.
