@@ -55,3 +55,8 @@ Date: Oct 24, 2024
 - Lynn: Continue working on switching between audio devices
 - Domenic: Work on redesigning the UI and correctly implementing the load and delete functions on the desktop application.
 - Fahim: Review implementation of sprint 2 goals to find room for improvement.
+
+# 11/22 Assignment 5 Checkup & Assignment 6 Discussion
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
+Date: Nov 22, 2024
+- Discussed near-finished progress on Assignment 5 individual unit tests, and worked on Assignment 6 together
