@@ -64,3 +64,9 @@ Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Nov 19, 2024
 ### Sprint 3 Progress
 - Goals have been achieved. All that remains are implementing unit tests and including them in our workflow. Additionally, any touch ups needed for our wiki, readme, etc. should be worked on in the remaining time.
+
+# 11/26 Scrum Meeting
+Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
+Date: Nov 26, 2024
+### 
+- 
