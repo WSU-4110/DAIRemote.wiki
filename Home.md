@@ -1,15 +1,15 @@
 # Welcome to the DAIRemote wiki!
 DAIRemote is a versatile display, audio, and input remote for Windows desktops. It allows users to:
-* Save and load display profiles
+* Save, load, update, and delete display profiles
 * Cycle through audio playback devices
+* Use hotkeys for audio cycling, audio playback devices, and display profiles
 * Use an Android phone as a keyboard and mouse input
 
 Meeting Minutes:
+- [Daily Standup Meetings](https://github.com/WSU-4110/DAIRemote/wiki/Daily-Standup-Meetings)
 - [Sprint planning minutes](https://github.com/WSU-4110/DAIRemote/wiki/Sprint-planning-meetings)
 - [Sprint retrospective minutes](https://github.com/WSU-4110/DAIRemote/wiki/Sprint-retrospectives)
 - [Other minutes](https://github.com/WSU-4110/DAIRemote/wiki/Other-meetings)
-- [Sprint backlogs](https://github.com/WSU-4110/DAIRemote/wiki/Sprint-backlogs)
-
 
 ## Team Members:
 - Shawinder Minhas (shawiminhas) - [hk1225@wayne.edu](mailto:hk1225@wayne.edu)
@@ -19,7 +19,3 @@ Meeting Minutes:
 - Domenic Zarza (dzarza2003) - [hi5947@wayne.edu](mailto:hi5947@wayne.edu)
 
 Sprint Plans, Sprint Retrospectives, Backlogs, and Scrum Meeting Documentations will be found on this wiki!
-
-
-
-
