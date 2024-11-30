@@ -69,4 +69,4 @@ Date: Nov 19, 2024
 Attendees: Mehad, Fahim, Domenic, Lynn, Shawinder<br />
 Date: Nov 26, 2024
 ### 
-- 
+- Discussed touch-ups made for the project and additional documentation needed (video guide for project).
