@@ -23,3 +23,5 @@ Group
 - Start Doing: Start cleaning up current implementations and fix bugs as needed.
 - Continue Doing: Our goals are being met, therefore satisfactory progress is being made and should continue.
 - Stop Doing: Stop having unstandardized code due to multiple collaborators.
+# Sprint 3 Cancelled & Consolidated to Final Presentation
+As decided by the instructors, Sprint 3 presentations were cancelled. Progress was made on improving app functionality, bug fixing, application UI, hotkeys, and etc. Satisfactory progress have been made by the team and should begin wrapping up requirements for our project as the final presentation nears.
